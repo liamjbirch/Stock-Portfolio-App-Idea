@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Stock Portfolio Idea",
+  "description": "A modern, interactive stock portfolio viewer using TradingView widgets, allowing users to showcase their curated stock collections from NASDAQ and NYSE with descriptions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
